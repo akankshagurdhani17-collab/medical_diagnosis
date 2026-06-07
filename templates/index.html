@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Medical Diagnosis</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        padding: 20px;
+    }
+
+    .container {
+        width: 100%;
+        max-width: 600px;
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(12px);
+        border-radius: 18px;
+        padding: 30px;
+        box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+        border: 1px solid rgba(255,255,255,0.2);
+        color: white;
+    }
+
+    h1 {
+        text-align: center;
+        margin-bottom: 25px;
+        font-size: 26px;
+        letter-spacing: 2px;
+        color: #00e5ff;
+    }
+
+    label {
+        font-size: 14px;
+        font-weight: 500;
+        color: #e0f7fa;
+    }
+
+    input, select {
+        width: 100%;
+        padding: 10px;
+        margin-top: 6px;
+        margin-bottom: 14px;
+        border-radius: 10px;
+        border: none;
+        outline: none;
+        background: rgba(255,255,255,0.15);
+        color: white;
+        transition: 0.3s;
+    }
+
+    input::placeholder {
+        color: #ccc;
+    }
+
+    input:focus, select:focus {
+        background: rgba(255,255,255,0.25);
+        box-shadow: 0 0 10px #00e5ff;
+    }
+
+    option {
+        color: black;
+    }
+
+    .submit-btn {
+        background: linear-gradient(90deg, #00e5ff, #7c4dff);
+        color: white;
+        font-weight: bold;
+        cursor: pointer;
+        border: none;
+        padding: 12px;
+        border-radius: 10px;
+        width: 100%;
+        transition: 0.3s;
+        font-size: 16px;
+    }
+
+    .submit-btn:hover {
+        transform: scale(1.03);
+        box-shadow: 0 0 15px #00e5ff;
+    }
+
+    .header {
+        text-align: center;
+        font-size: 40px;
+        margin-bottom: 10px;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    @media (max-width: 600px) {
+        .grid {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">🩺</div>
+    <h1>Medical Diagnosis System</h1>
+
+    <form method="post">
+
+        <div class="grid">
+
+            <div>
+                <label>Enter Age:</label>
+                <input type="number" name="inp1">
+            </div>
+
+            <div>
+                <label>Enter BP_systolic:</label>
+                <input type="number" name="inp2">
+            </div>
+
+            <div>
+                <label>Enter Cholesterol:</label>
+                <input type="number" name="inp3">
+            </div>
+
+            <div>
+                <label>Enter Weight_kg:</label>
+                <input type="number" name="inp4">
+            </div>
+
+            <div>
+                <label>Enter BMI:</label>
+                <input type="number" name="inp5" step="any">
+            </div>
+
+            <div>
+                <label>Enter BloodSugar:</label>
+                <input type="number" name="inp6">
+            </div>
+
+            <div>
+                <label>Enter FastingSugar:</label>
+                <input type="number" name="inp7">
+            </div>
+
+            <div>
+                <label>Enter ExerciseHours_Week:</label>
+                <input type="number" name="inp8">
+            </div>
+
+        </div>
+
+        <label>Select FamilyHistory:</label>
+        <select name="inp9">
+            <option>--Choose One--</option>
+            <option value="yes">yes</option>
+            <option value="no">no</option>
+        </select>
+
+        <label>Select Smoking habit:</label>
+        <select name="inp10">
+            <option>--Choose One--</option>
+            <option value="yes">yes</option>
+            <option value="no">no</option>
+        </select>
+
+        <label>Select Alcohol habit:</label>
+        <select name="inp11">
+            <option>--Choose One--</option>
+            <option value="occasional">occasional</option>
+            <option value="regular">regular</option>
+            <option value="no">no</option>
+        </select>
+
+        <label>Select Stress Level:</label>
+        <select name="inp12">
+            <option>--Choose One--</option>
+            <option value="high">high</option>
+            <option value="low">low</option>
+            <option value="medium">medium</option>
+        </select>
+
+        <input type="submit" class="submit-btn">
+
+    </form>
+</div>
+
+</body>
+</html>
